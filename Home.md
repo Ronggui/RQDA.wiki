@@ -1,1 +1,1 @@
-[Note on "Fail to write to database"](https://github.com/Ronggui/RQDA/wiki/Note-on-%22Fail-to-write-to-database%22)
+[Note on "Fail to write to database"](https://github.com/Ronggui/RQDA/wiki/Note-on-%22Fail-to-write-to-database%22-|-RQDA)
