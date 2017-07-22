@@ -1,14 +1,14 @@
 ### Install support for d3
 `install.packages('d3Network')`
 
-### Installation for macOS Sierra
+### Installation for macOS from source package
 
 1. Open a Terminal and run the following command to install xcode: 
 > sudo xcode-select --install
 
 2. Go to http://xquartz.macosforge.org/landing/, download and install XQuartz-2.7.7.dmg.
 
-3. Go to https://www.macports.org/install.php, download and install macport (Install MacPorts for your version of OS X)
+3. Go to https://www.macports.org/install.php, download and install macport (Install MacPorts for your version of OS X, e.g Sierra)
 
 4. Open a Terminal and run the following commands:
 > sudo port install pkgconfig
