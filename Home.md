@@ -20,7 +20,7 @@
 6. If the above step is successful, launch R and install RQDA from within R:
 > install.packages('RQDA', type='source')
 
-7. If all steps are successful, then we can laugh RQDA by the following R command:
+7. If all steps are successful, then we can launch RQDA by the following R command:
 > library(RQDA) 
 
 ### Errors and Bugs
