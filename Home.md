@@ -12,6 +12,7 @@
 
 4. Open a Terminal and run the following commands:
 > sudo port install pkgconfig
+
 > sudo port install gtk2
 
 5. Download and install the binary version of R.
