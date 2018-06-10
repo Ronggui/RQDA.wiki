@@ -23,6 +23,8 @@
 7. If all steps are successful, then we can launch RQDA by the following R command:
 > library(RQDA) 
 
+### [Using RQDA for inductive qualitative analysis](http://www.obriain.com/primers/rqda.php)
+
 ### Errors and Bugs
 ["Fail to write to database"](https://github.com/Ronggui/RQDA/wiki/Note-on-%22Fail-to-write-to-database%22-|-RQDA)
 
