@@ -1,4 +1,4 @@
-Problem: as Ubuntu 20.04 / r-base-core does not ship with the r-api library anymore, RQDA can't be installed natively. However you can use a virtual machine with Ubuntu 18.04 and RQDA.
+Problem: as Ubuntu 20.04 / r-base-core does not ship with the r-api library anymore, RQDA can't be installed natively. Related is the discussion ["Package was archived on CRAN #38"](https://github.com/Ronggui/RQDA/issues/38) and a [new fork of RQDA](https://github.com/JanMarvin/RQDA). The following notes show a workaround for running the original RQDA in Ubuntu 18.04 and optionally via a virtual machine on Ubuntu 20.04 LTS.
 
 ## Xubuntu / RStudio 1.3.1073 / RQDA 0.3-1 / RSQLite 2.2.0
 
@@ -22,6 +22,8 @@ Install Xubuntu 18.04 in a virtual machine and install RQDA via the following co
 
 Download the latest [RStudio Desktop](https://rstudio.com/products/rstudio/download/).
 
+`sha256sum rstudio*deb`
+
 `sudo dpkg -i rstudio*deb`
 
 `sudo apt --fix-broken install`
@@ -33,6 +35,7 @@ Start RStudio and insert the following commands in the console:
 `install.packages('https://cran.r-project.org/src/contrib/Archive/gWidgetsRGtk2/gWidgetsRGtk2_0.0-86.1.tar.gz', repos=NULL, type="source")`
 
 `install.packages("devtools")`
+
 `require(devtools)`
 
 `devtools::install_github("Ronggui/RQDA")`
